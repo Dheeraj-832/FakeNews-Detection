@@ -87,12 +87,6 @@ Gradio will open a browser window where you can test your model live by entering
 
 ---
 
-## 📸 Screenshots (Optional)
-
-_Add screenshots of your model interface or Colab notebook here to visually showcase your project._
-
----
-
 ## 📌 Dependencies
 
 ```txt
@@ -109,8 +103,8 @@ gradio
 
 **Abhigna Rao Lingala**  
 B.Tech CSE student | ML & AI enthusiast  
-🔗 [LinkedIn Profile](https://www.linkedin.com/in/your-link)  
-📧 [your.email@example.com](mailto:your.email@example.com)
+🔗 [LinkedIn Profile](https://www.linkedin.com/in/abhignaraolingala/)  
+📧 [My Email]: lingalaabhignarao@gmail.com (or) abhignarao_lingala@srmap.edu.in
 
 ---
 
